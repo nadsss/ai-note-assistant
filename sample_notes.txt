@@ -1,0 +1,9 @@
+TinyML is the practice of running machine learning models on tiny, low-power devices.
+
+Edge AI means AI computations happen close to where data is produced (on-device or near-device), which reduces latency and can improve privacy.
+
+Common AI model lifecycle steps include data collection, preprocessing, training, evaluation, deployment, and monitoring.
+
+Natural language processing (NLP) includes tasks like text classification, question answering, summarization, and information retrieval.
+
+A retrieval system can find relevant text passages for a user query using vector representations such as TF-IDF or embeddings.
